@@ -22,8 +22,63 @@
 .testimonial-card footer{display:flex;flex-direction:column;gap:3px;margin-top:22px}
 .testimonial-card footer strong{color:#123b2c}
 .testimonial-card footer span{font-size:.9rem;color:#718076}
-.team-section{background:#f7f9f7}
-.team-card{height:100%;padding:28px 18px;text-align:center;background:#fff;border:1px solid #e5ece7;border-radius:14px}
-.team-initials{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:#e8f1eb;color:#17613f;font:900 1.35rem Roboto,sans-serif}
-.team-card h3{font-size:1.1rem;margin-bottom:6px;color:#123b2c}
-.team-card p{margin:0;color:#6b7b70}
+/* About page team section */
+.team-section {
+    background: #f7f9f7;
+}
+
+.team-card {
+    height: 100%;
+    padding: 20px 16px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #e5ece7;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.team-photo {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    margin-bottom: 18px;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #e8f1eb;
+}
+
+.team-photo img {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+}
+
+.team-photo-fallback {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    color: #17613f;
+    font: 900 1.8rem Roboto, sans-serif;
+}
+
+.team-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+    color: #123b2c;
+}
+
+.team-card p {
+    margin: 0;
+    color: #6b7b70;
+}
+
+@media (max-width: 767px) {
+    .team-photo {
+        height: 260px;
+    }
+}
