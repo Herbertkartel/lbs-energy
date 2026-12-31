@@ -82,3 +82,25 @@
         height: 260px;
     }
 }
+/* Mobile scrolling stability */
+@media (max-width: 767px) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .solution-card:hover {
+        transform: none;
+    }
+
+    .btn-lbs:hover {
+        transform: none;
+    }
+
+    .navbar {
+        box-shadow: 0 2px 12px rgba(12,48,31,.06);
+    }
+}
